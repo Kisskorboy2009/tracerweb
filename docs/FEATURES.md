@@ -26,12 +26,11 @@
 ## Asztali változat
 
 **Lapok** – rögzítés, némítás, másolás, altatás, húzással átrendezés, bezárt lap
-visszanyitása (`Ctrl Shift T`). A lapkezelő aktivitási hőtérképet mutat, és a
-hasonló című lapokat helyben, a címek alapján csoportosítja.
+visszanyitása (`Ctrl Shift T`), lapcsoportok, függőleges lapok, osztott nézet.
 
 **Keresés és navigáció** – címsorjavaslatok a könyvjelzőkből és az előzményekből,
 parancspaletta (`Ctrl K`), oldalon belüli keresés (`Ctrl F`) találatszámlálóval,
-nagyítás 50–200%, képernyőkép, oldal mentése HTML-ként vagy MHTML-ként.
+nagyítás 50–200%, képernyőkép, oldal mentése.
 
 **Kezdőlap** – kereső, óra, Shields-statisztika, gyorsgombok, gyakran látogatott
 oldalak vagy a beépített ajánlások, választható háttérkép és sötétítés.
@@ -56,5 +55,5 @@ Steam, Roblox) hivatkozásainak megnyitása.
 | Oldal mentése            | `Ctrl S`                       |
 | Nagyítás                 | `Ctrl +` / `Ctrl −` / `Ctrl 0` |
 | Privát ablak             | `Ctrl Shift N`                 |
-| Ghost Protocol           | `Ctrl Shift Delete`            |
+| Böngészési adatok törlése | `Ctrl Shift Delete`           |
 | Teljes képernyő          | `F11`                          |

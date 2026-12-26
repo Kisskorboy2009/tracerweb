@@ -13,7 +13,7 @@ frissül. A frissítő a verziószám alapján választ, és minden letöltött 
   újraindul.
 - Ha nem kattintasz rá, a frissítés a következő kilépéskor csendben települ.
 - Telepítés után a letöltött telepítőfájl automatikusan törlődik.
-- A Beállítások → Tracer frissítések részben kikapcsolható, és kézzel is indítható
+- A Beállítások → Névjegy részben kikapcsolható, és kézzel is indítható
   ellenőrzés.
 
 Egy kiadáshoz ezek a fájlok kellenek: `Tracer-Setup-<verzió>-x64.exe`, a hozzá

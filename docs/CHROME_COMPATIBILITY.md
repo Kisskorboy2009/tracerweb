@@ -1,32 +1,18 @@
 # Chrome-bővítmények kompatibilitása
 
-A Tracer az Electron bővítménytámogatására épül, amelyet saját adapterek egészítenek
-ki. A legtöbb tartalomszkriptet és felugró panelt használó bővítmény működik; az
-egész böngészőt mélyen módosító bővítmények nem mindig.
+A Tracer a Microsoft WebView2 beépített bővítménytámogatását használja. A webhelyeken
+futó tartalomszkriptek és a tárolást használó egyszerű bővítmények működnek; az egész
+böngészőt mélyen módosító bővítmények csak részben vagy egyáltalán nem.
 
-## Támogatott API-k
+## Korlátok
 
-| API                            | Támogatás                                                                           |
-| ------------------------------ | ----------------------------------------------------------------------------------- |
-| `storage`, `runtime`, `i18n`   | Az Electron beépített támogatása                                                    |
-| `tabs`, `windows`              | A Tracer valódi lap- és ablakmodelljéhez kötve                                      |
-| `scripting`, tartalomszkriptek | Igen, a jóváhagyott webhelyeken                                                     |
-| `permissions`                  | Lekérdezés, opcionális `tabs`/`notifications` és HTTP/HTTPS hostjogok jóváhagyással |
-| `contextMenus`                 | Oldal-, kijelölés-, link-, mező-, keret- és médiamenük, almenük, jelölők            |
-| `notifications`                | `basic` típusú rendszerértesítések, kattintás és bezárás eseménnyel                 |
-| `tabCapture`                   | Az aktív lap hangjának rögzítése (videó nélkül)                                     |
-| `webNavigation`                | Navigációs események a normál lapokhoz                                              |
+- A bővítmény saját felülete (a felugró panel) külön lapon nyílik meg.
+- A böngésző lapjait és ablakait kezelő API-kra (`tabs`, `windows`) épülő funkciók
+  hiányosak lehetnek.
+- Chrome-témák és a bővítmények automatikus frissítése nem támogatott.
 
-A `chrome` és a `browser` névtér egyaránt elérhető, a felületeken és a Manifest V3
-háttérszolgáltatásban is.
+Telepítéskor a Tracer felsorolja, mihez kér hozzáférést a bővítmény. Ebből nem derül ki
+minden használt funkció, ezért előfordulhat, hogy egy telepített bővítmény részben
+működik.
 
-## Nem támogatott
-
-- `nativeMessaging` és `privacy` – az ezeket kötelezően kérő bővítmények telepítése
-  hibaüzenettel áll le.
-- Chrome-témák és a bővítmények automatikus frissítése.
-- Képes, listás, folyamatjelzős vagy gombos értesítések.
-
-Telepítéskor a Tracer jelzi, ha egy bővítmény olyan API-t kér, amelyet nem tud
-kiszolgálni. Ez előzetes szűrés: egy csomag a manifestből nem látható API-kat is
-használhat, ezért ritkán előfordulhat, hogy egy telepített bővítmény részben működik.
+A 0.4-es változatokban telepített bővítményeket a 0.5.0-ban újra hozzá kell adni.
