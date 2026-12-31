@@ -1,7 +1,8 @@
 # Bővítmények
 
 A telepített bővítmények ikonja az eszköztáron van; rákattintva a paneljük az ikon alatt
-nyílik meg. A jobb gombos menüből el lehet rejteni őket az eszköztárról. A hozzáadás a
+nyílik meg, az oldalpanelt használóké pedig az oldal mellett. A bővítmények saját
+billentyűi is működnek, ha a Tracer nem használja őket. A jobb gombos menüből el lehet rejteni őket az eszköztárról. A hozzáadás a
 Beállítások → Bővítmények részben van. Bővítmények csak a normál profilban futnak; privát, Tor és Sandbox ablakban nem.
 
 ## Telepítés

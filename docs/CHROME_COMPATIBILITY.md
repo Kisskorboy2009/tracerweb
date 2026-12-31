@@ -8,6 +8,10 @@ böngészőt mélyen módosító bővítmények csak részben vagy egyáltalán 
 
 - A felugró panelből elérhetők a nyitott lapok (lekérdezés, üzenet, script futtatása,
   új lap); a háttérben futó rész `tabs` és `windows` hívásai hiányosak lehetnek.
+- Az oldalpanelt (`sidePanel`) használó bővítmények panelje az oldal mellett nyílik meg, és
+  a `tabs`, `windows` és `tabGroups` hívásaikat a Tracer szolgálja ki. Ehhez telepítéskor
+  egy saját szkriptet tesz a bővítmény elé.
+- A natív alkalmazásokkal való közvetlen kapcsolat (`nativeMessaging`) nem működik.
 - Az `activeTab` engedélyt a WebView2 nem tudja megadni. Az ilyen bővítmény ezért minden
   webhelyhez kap hozzáférést; a Tracer ezt telepítés előtt kiírja.
 - Chrome-témák nem támogatottak.
