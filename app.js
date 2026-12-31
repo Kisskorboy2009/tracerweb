@@ -65,6 +65,20 @@ const revealed = new IntersectionObserver(
 );
 document.querySelectorAll('.reveal').forEach((element) => revealed.observe(element));
 
+// The film waits for a click; until then only its poster is loaded.
+const film = document.querySelector('#film-video');
+const filmPlay = document.querySelector('#film-play');
+film.controls = false;
+filmPlay.hidden = false;
+filmPlay.addEventListener('click', () => {
+  film.play().catch(() => {});
+  film.focus();
+});
+film.addEventListener('play', () => {
+  film.controls = true;
+  filmPlay.hidden = true;
+});
+
 const shieldToggle = document.querySelector('#shield-toggle');
 shieldToggle.addEventListener('click', () => {
   const enabled = shieldToggle.getAttribute('aria-checked') !== 'true';

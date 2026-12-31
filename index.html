@@ -109,6 +109,32 @@
     </div>
 
     <div class="page">
+      <section class="film section" id="film" aria-labelledby="film-title">
+        <div class="container narrow reveal">
+          <span class="eyebrow">A film</span>
+          <h2 id="film-title">Ötven másodperc.<br /><span>Minden, ami Tracer.</span></h2>
+        </div>
+        <figure class="film-frame container reveal">
+          <div class="showcase-glow" aria-hidden="true"></div>
+          <video
+            id="film-video"
+            src="assets/tracer-film.mp4"
+            poster="assets/tracer-film.webp"
+            width="1920"
+            height="1080"
+            preload="none"
+            playsinline
+            controls
+            aria-label="A Tracer bemutató filmje zenével: reklámmentes böngészés, sebességmérés, fordítás, munkaterületek és testreszabás"
+          ></video>
+          <button class="film-play" id="film-play" type="button" hidden>
+            <span class="film-play-dot"
+              ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" /></svg></span
+            >Lejátszás hanggal
+          </button>
+        </figure>
+      </section>
+
       <section class="intro section" id="miert" aria-labelledby="intro-title">
         <div class="container narrow reveal">
           <span class="eyebrow">Melletted áll</span>

@@ -512,6 +512,87 @@ h1 {
   transform: none;
 }
 
+/* The film */
+.film {
+  text-align: center;
+  padding-bottom: 0;
+}
+.film .narrow {
+  display: grid;
+  justify-items: center;
+}
+.film-frame {
+  position: relative;
+  margin-top: clamp(40px, 5vw, 72px);
+}
+.film-frame video {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  background: var(--night);
+  box-shadow:
+    0 0 0 1px #ffffff14,
+    0 50px 120px #0009,
+    0 12px 30px #0006;
+}
+.film-play {
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 26px 10px 10px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--dark-text);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 18px 60px #0009;
+  transform: translateX(-50%);
+  transition: transform 300ms var(--ease);
+}
+.film-play[hidden] {
+  display: none;
+}
+.film-play:hover {
+  transform: translateX(-50%) scale(1.05);
+}
+.film-play-dot {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--dark-text);
+}
+.film-play-dot svg {
+  width: 24px;
+  fill: var(--accent);
+}
+
+@media (max-width: 720px) {
+  .film-play {
+    left: auto;
+    right: 10px;
+    bottom: 10px;
+    gap: 0;
+    padding: 3px;
+    font-size: 0;
+    transform: none;
+  }
+  .film-play:hover {
+    transform: none;
+  }
+}
+
 /* Intro and product showcase */
 .intro {
   text-align: center;
