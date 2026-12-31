@@ -27,9 +27,9 @@ blokkolt kéréseit mutatja; a Shields panelen webhelyenként állítható minde
 
 ## YouTube
 
-Egy elkülönített környezetben futó segéd csak a YouTube oldalain, bekapcsolt
-Shields mellett dolgozik. A reklámként jelölt videót elnémítja, felgyorsítja vagy
-kihagyja, a reklámfelületeket elrejti; a normál lejátszáshoz nem nyúl. A YouTube
+Egy segéd csak a YouTube oldalain, bekapcsolt védelem mellett dolgozik. A lejátszó
+adataiból kiveszi a reklámokat, a reklámos választ pedig eldobja, és reklám nélkülit kér
+helyette. Ami mégis átjut, azt elnémítja és kihagyja, a reklámfelületeket elrejti. A YouTube
 felülete gyakran változik, ezért ritkán egy-egy reklám átjuthat.
 
 ## Android

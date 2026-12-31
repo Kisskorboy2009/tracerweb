@@ -6,10 +6,11 @@ böngészőt mélyen módosító bővítmények csak részben vagy egyáltalán 
 
 ## Korlátok
 
-- A bővítmény saját felülete (a felugró panel) külön lapon nyílik meg.
-- A böngésző lapjait és ablakait kezelő API-kra (`tabs`, `windows`) épülő funkciók
-  hiányosak lehetnek.
-- Chrome-témák és a bővítmények automatikus frissítése nem támogatott.
+- A felugró panelből elérhetők a nyitott lapok (lekérdezés, üzenet, script futtatása,
+  új lap); a háttérben futó rész `tabs` és `windows` hívásai hiányosak lehetnek.
+- Az `activeTab` engedélyt a WebView2 nem tudja megadni. Az ilyen bővítmény ezért minden
+  webhelyhez kap hozzáférést; a Tracer ezt telepítés előtt kiírja.
+- Chrome-témák nem támogatottak.
 
 Telepítéskor a Tracer felsorolja, mihez kér hozzáférést a bővítmény. Ebből nem derül ki
 minden használt funkció, ezért előfordulhat, hogy egy telepített bővítmény részben

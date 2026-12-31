@@ -1,6 +1,7 @@
 # Bővítmények
 
-Az eszköztár bővítmény ikonja a telepített bővítményeket nyitja meg, a hozzáadás a
+A telepített bővítmények ikonja az eszköztáron van; rákattintva a paneljük az ikon alatt
+nyílik meg. A jobb gombos menüből el lehet rejteni őket az eszköztárról. A hozzáadás a
 Beállítások → Bővítmények részben van. Bővítmények csak a normál profilban futnak; privát, Tor és Sandbox ablakban nem.
 
 ## Telepítés
@@ -19,9 +20,12 @@ jóváhagyás nélkül semmi nem települ.
 
 ## Kezelés
 
-A Beállítások → Bővítmények részben a bővítmények be- és kikapcsolhatók, törölhetők. A
-saját felületük külön lapon nyílik meg. A már nyitott lapokon a változás újratöltés
-után érvényesül.
+A Beállítások → Bővítmények részben a bővítmények be- és kikapcsolhatók, törölhetők. A már
+nyitott lapokon a változás újratöltés után érvényesül.
+
+Az áruházból telepített bővítmények új verzióját a Tracer indulás után és naponta kétszer
+keresi, ha az automatikus frissítés be van kapcsolva; az új verzió a következő indításkor
+lép életbe. Ha több engedélyt kér, mint a régi, nem települ magától.
 
 ## Ellenőrzések
 
